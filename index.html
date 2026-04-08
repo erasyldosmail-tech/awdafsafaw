@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: "Mocha Font", sans-serif;
+      background: linear-gradient(180deg, #391f16 0%, #120905 100%);
+      box-sizing: border-box;
+      overflow-x: hidden;
+    }
+    .header {
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: center;
+      max-width: 100%;
+      padding: 20px;
+      width: 100%;
+      background: rgba(0, 0, 0, 0.2);
+    }
+    .logo {
+      height: 70px;
+      width: 100px;
+      font-weight: bold;
+      letter-spacing: 2px;
+    }
+    nav {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      background-color: #52362c;
+      border-radius: 20px;
+      height: 80px;
+    }
+    nav a {
+      color: #ccc;
+      text-decoration: none;
+      margin: 0 15px;
+      font-size: 14px;
+    }
+    .btn-order {
+      background: rgb(15, 92, 55);
+      border: none;
+      padding: 10px 20px;
+      border-radius: 20px;
+      color: white;
+      cursor: pointer;
+    }
+    .icon {
+      height: 30px;
+      width: 30px;
+      margin-right: 20px;
+    }
+    .header-right {
+      display: flex;
+      align-items: center;
+    }
+    .hero {
+      display: flex;
+      justify-content: space-between;
+      align-items: start;
+      padding: 50px;
+    }
+    .hero h1 {
+      color: #b78529;
+      font-size: 80px;
+      margin: 0;
+    }
+    .hero p {
+      color: #ccc;
+      font-size: 18px;
+      margin: 20px 0;
+    }
+    .btn-main {
+      background: rgb(15, 92, 55);
+      border: none;
+      padding: 10px 20px;
+      border-radius: 20px;
+      color: white;
+      cursor: pointer;
+    }
+    .hero img {
+      width: 400px;
+      height: auto;
+      border-radius: 20px;
+    }
+    .grid {
+      padding-top: 100px;
+      display: grid;
+      grid-template-columns: repeat(3, 300px);
+      gap: 90px;
+      margin: 0 auto;
+      justify-content: center;
+    }
+    .grid img {
+      width: 80px;
+
+      height: auto;
+      border-radius: 20px;
+    }
+
+    .card {
+      background: rgba(83, 56, 36, 0.2);
+      border-radius: 20px;
+      padding: 20px;
+      display: grid;
+      grid-template-rows: auto 1fr auto;
+      gap: 15px;
+      width: 300px;
+    }
+    .box {
+      position: relative;
+    }
+    .box img {
+      width: 100px;
+      height: auto;
+      border-radius: 20px;
+    }
+    .rate {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      background: rgb(15, 92, 55);
+      color: white;
+      padding: 5px 10px;
+      border-radius: 20px;
+      font-size: 12px;
+    }
+    .content h2 {
+      color: #b78529;
+      margin: 0;
+    }
+    .content .description {
+      color: #ccc;
+      font-size: 14px;
+    }
+    .footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .price {
+      color: #b78529;
+      font-size: 18px;
+      font-weight: bold;
+    }
+    .cont {
+      min-height: 100vh;
+      min-width: 100vw;
+    }
+    .cont {
+      display: grid;
+      grid-template-columns: repeat(2, 500px);
+      grid-template-rows: repeat(2, 300px);
+      gap: 20px;
+      padding: 50px;
+      justify-content: center;
+      column-gap: 400px;
+      position: relative;
+    }
+    .cont .text h1,
+    p {
+      color: bisque;
+      padding: 20px;
+      line-height: 1.5;
+    }
+    .teg {
+      color: #b78529;
+      text-align: center;
+    }
+    .cont img {
+      width: 300px;
+      height: auto;
+      border-radius: 20px;
+      position: absolute;
+      right: 44%;
+      top: 10%;
+    }
+    .btn {
+      background: rgb(15, 92, 55);
+      border: none;
+      padding: 10px 20px;
+      border-radius: 20px;
+      color: white;
+      cursor: pointer;
+      position: absolute;
+      font-size: 60px;
+      right: 47%;
+      top: 67%;
+    }
+  </style>
+  <body>
+    <div class="header">
+      <img
+        src="img/Mocha Font by Pentagonistudio · Creative Fabrica.jpeg"
+        alt=""
+        class="logo"
+      />
+      <nav>
+        <a href="#">Главная</a>
+        <a href="#">Меню</a>
+        <a href="#">О нас</a>
+        <a href="#">Отзывы</a>
+        <a href="#">Акции</a>
+      </nav>
+      <div class="header-right">
+        <img
+          src="7694032_bell_message_messages_notification_alarm_icon.png"
+          alt=""
+          class="icon"
+        />
+        <button class="btn-order">Сделать заказ</button>
+      </div>
+    </div>
+
+    <section class="hero">
+      <div class="heroes">
+        <h1>Открой для себя <br />превосходный вкус <br />в каждом глотке!</h1>
+        <p>
+          У нас кофе — не просто напиток, а искусство. <br />
+          Приглашаем вас на уникальное кулинарное путешествие.
+        </p>
+        <button class="btn-main">Выбрать кофе</button>
+      </div>
+      <img src="Без названия (90).jpeg" alt="" />
+    </section>
+
+    <div class="grid">
+      <div class="card">
+        <div class="box">
+          <img src="Без названия (90).jpeg" alt="" />
+          <div class="rate">4.9 ★</div>
+        </div>
+        <div class="content">
+          <h2>Cappuccino</h2>
+          <p class="description">
+            20% эспрессо, 40% молоко и 40% молочной пенки.
+          </p>
+        </div>
+        <div class="footer">
+          <span class="price">120 р.</span>
+          <button class="add-btn">+</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="box">
+          <img src="Без названия (90).jpeg" alt="" />
+          <div class="rate">4.9 ★</div>
+        </div>
+        <div class="content">
+          <h2>Latte</h2>
+          <p class="description">
+            Нежный кофе с молоком и тонким ароматом ванили.
+          </p>
+        </div>
+        <div class="footer">
+          <span class="price">110 р.</span>
+          <button class="add-btn">+</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="box">
+          <img src="Без названия (90).jpeg" alt="" />
+          <div class="rate">4.9 ★</div>
+        </div>
+        <div class="content">
+          <h2>Espresso</h2>
+          <p class="description">
+            Крепкий и насыщенный кофе в маленькой чашке.
+          </p>
+        </div>
+        <div class="footer">
+          <span class="price">90 р.</span>
+          <button class="add-btn">+</button>
+        </div>
+      </div>
+    </div>
+
+    <h2 class="teg">Bodrin IT</h2>
+    <div class="cont">
+      <div class="text">
+        <h1>Lorem, ipsum dolor.</h1>
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Perspiciatis
+          dicta esse sequi voluptatem! Ipsa, nemo nihil error maxime distinctio
+          molestiae.
+        </p>
+      </div>
+      <div class="text">
+        <h1>Lorem, ipsum dolor.</h1>
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Perspiciatis
+          dicta esse sequi voluptatem! Ipsa, nemo nihil error maxime distinctio
+          molestiae.
+        </p>
+      </div>
+      <div class="text">
+        <h1>Lorem, ipsum dolor.</h1>
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Perspiciatis
+          dicta esse sequi voluptatem! Ipsa, nemo nihil error maxime distinctio
+          molestiae.
+        </p>
+      </div>
+      <div class="text">
+        <h1>Lorem, ipsum dolor.</h1>
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Perspiciatis
+          dicta esse sequi voluptatem! Ipsa, nemo nihil error maxime distinctio
+          molestiae.
+        </p>
+      </div>
+      <img src="Без названия (90).jpeg" alt="" />
+      <button class="btn">заказ</button>
+    </div>
+  </body>
+</html>
